@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Gemini Agent Studio",
+    "description": "Nome da extensão"
+  },
+  "extensionDescription": {
+    "message": "Extensão para gerar conteúdo com agentes personalizados usando Gemini API",
+    "description": "Descrição da extensão"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Agent Studio",
+  "version": "1.0",
+  "description": "Extensão para gerar conteudo com agentes personalizados usando Gemini API",
+  "default_locale": "pt_BR",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content-scripts/content.js"
+      ]
+    }
+  ],
+  "commands": {
+    "trigger-agent": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+P"
+      },
+      "description": "Ativar prompt do agente Gemini"
+    }
+  },
+  "icons": {
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "content-scripts/prompt-ui/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

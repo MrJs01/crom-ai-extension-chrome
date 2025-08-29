@@ -1,0 +1,126 @@
+body {
+    width: 400px;
+    padding: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+}
+
+h1 {
+    font-size: 1.4em;
+    margin: 0 0 15px 0;
+    color: #1a73e8;
+    text-align: center;
+}
+
+.agent-controls {
+    margin-bottom: 15px;
+}
+
+button {
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #5f6368;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.editor-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#cancel-agent {
+    background: #e0e0e0;
+    color: #333;
+    flex: 1;
+}
+
+#save-agent {
+    background: #1a73e8;
+    color: white;
+    flex: 1;
+}
+
+.agent-item {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.agent-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.agent-item p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: #5f6368;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.agent-item-controls {
+    display: flex;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.agent-item button {
+    padding: 3px 8px;
+    font-size: 0.8em;
+    width: auto;
+}
+
+.status {
+    padding: 8px;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+.status-error {
+    background: #ffebee;
+    color: #b71c1c;
+}
+
+.status-success {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
